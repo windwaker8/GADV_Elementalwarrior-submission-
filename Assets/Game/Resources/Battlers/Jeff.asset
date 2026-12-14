@@ -24,7 +24,7 @@ MonoBehaviour:
   Speed: 2
   AtkGrowth: 2
   DefGrowth: 2
-  SkillGrowth: 3
+  SkillGrowth: 2
   IQGrowth: 3
   SpeedGrowth: 3
   HPGrowth: 4

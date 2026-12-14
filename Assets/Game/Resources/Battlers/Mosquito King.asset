@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Character
   name: Mosquito King
   sprite: {fileID: -9157718566526033825, guid: 54aa8135be9dff3439a64fda6e88a389, type: 3}
-  weakness: 0
+  weakness: 1
   MaxHP: 200
   MaxPP: 40
   Atk: 9

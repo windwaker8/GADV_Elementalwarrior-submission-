@@ -5,7 +5,7 @@ using System.Collections;
 
 public class RollingDigit : MonoBehaviour
 {
-    public Sprite[] digitFrames;     // Array of 132 sub-sprites
+    public Sprite[] digitFrames;     // 121 sprites Array: 0-9 (12 frames each) + 1 blank (index 120)
     public Image digitImage;
     public int framesPerDigit = 12;  // 12 sub-frames per digit step
     public int blankFrameIndex = 120; // Sprite index where blank frames start
